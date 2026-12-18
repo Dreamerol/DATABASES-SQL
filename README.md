@@ -289,11 +289,7 @@ This repository contains SQL tasks and exercises completed for the **Databases C
 
 
 
-
 ---
-
-
-
 
 
 
@@ -302,14 +298,13 @@ This repository contains SQL tasks and exercises completed for the **Databases C
 </h2>
 
 
-
+---
 
 
 <br>
 
 
-
-
+<br>
 
 
 
